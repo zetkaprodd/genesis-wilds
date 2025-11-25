@@ -30,5 +30,6 @@ const moodLabel = computed(() => {
   border-radius: 10px;
   width: 250px;
   background: #fafafa;
+  color: black;
 }
 </style>
